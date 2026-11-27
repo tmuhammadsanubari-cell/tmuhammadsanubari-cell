@@ -107,7 +107,7 @@ I'm an **Informatics student at Telkom University** (expected graduation 2027), 
 
 - [**Matwona Smart Order**](https://github.com/tmuhammadsanubari-cell/matwona-smart-order) — QR table ordering system for a restaurant, built by a team of 7. Front-end lead for the cashier and admin dashboards (Next.js, NestJS, FastAPI), with 197 web and 149 API tests.
 - [**Golden Barber Landing Page**](https://github.com/tmuhammadsanubari-cell/golden-barber-landing-page) — Astro, React, Supabase site for an 11-branch barbershop brand, with an admin panel, SEO, and e2e tests. Prototype stage.
-- [**Portal Info Peserta**](https://github.com/tmuhammadsanubari-cell/InfoPeserta) — Participant information portal in native PHP and MySQL for shared hosting, with an admin panel and CSV export.
+- [**ManA Social Cafe**](https://github.com/tmuhammadsanubari-cell/mana-social-cafe) — Landing page for a café in Bandung with two outlets (Buah Batu and Dago, including a cottage). Static Astro site with content from Sanity CMS, so menu items and prices are edited in a Studio. 75 menu items imported, with CI for lint, type check, unit tests, and secret scanning. MVP in progress.
 - [**RuangKita**](https://github.com/tmuhammadsanubari-cell/Ruang-Kita) — Campus facility reservation app with React, TypeScript, and Supabase.
 - [**Food Ordering Web App**](https://github.com/tmuhammadsanubari-cell/food-ordering-web-app) — Laravel REST API with a React frontend and simulated QRIS payment.
 
