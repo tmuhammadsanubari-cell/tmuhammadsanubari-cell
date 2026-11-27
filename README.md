@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋, I'm Taura Muhammad Sanubari</h1>
 
 <p align="center">
-  <b>Aspiring Data & AI/Machine Learning</b><br>
+  <b>Aspiring Data & AI/Machine Learning · Website Developer</b><br>
   Informatics Student at Telkom University · Bandung, Indonesia
 </p>
 
@@ -23,11 +23,11 @@
 
 ## 🧑‍💻 About Me
 
-I'm an **Informatics student at Telkom University** (expected graduation 2027), focused on **Data Science and Machine Learning**, with a steady habit of building web apps on the side.
+I'm an **Informatics student at Telkom University** (expected graduation 2027), focused on **Data Science and Machine Learning**. I'm also a **Website Developer**, building websites and web apps from landing pages to full-stack systems with admin panels.
 
 - 🏭 Interned as a **Machine Learning Engineer at Toyota Motor Manufacturing Indonesia (TMMIN)**: a spare-parts demand forecasting proof of concept covering nearly 2 million time-series rows and 30,490 SKUs.
 - 🎓 Final project (in progress): improving multi-criteria recommender systems with Naive Bayes imputation and Random Forest aggregation.
-- 🌐 Web projects with Next.js, Astro, React, NestJS, Laravel, and Supabase, backed by unit and end-to-end tests.
+- 🌐 **Website Developer**: web projects with Next.js, Astro, React, NestJS, Laravel, and Supabase, backed by unit and end-to-end tests.
 - 🤝 **Open to work** as Data Scientist, Machine Learning Specialist, Software Engineer, or Web Developer. Bandung and Jakarta, on-site or hybrid.
 
 ## 💼 Experience
